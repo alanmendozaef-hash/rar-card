@@ -1,6 +1,6 @@
 {
- "version": "2026-11-30T17:36:14+00:00",
- "updated": "2026-11-30T17:36:14+00:00",
+ "version": "2026-11-30T17:54:03+00:00",
+ "updated": "2026-11-30T17:54:03+00:00",
  "regions": [
   {
    "id": "acapulco",
@@ -618,6 +618,18 @@
    "vertical": "returnee",
    "by": "sales",
    "at": "2026-11-30T17:35:01.000Z"
+  },
+  {
+   "rid": "gto",
+   "vertical": "returnee",
+   "by": "rep",
+   "at": "2026-11-30T17:53:00.000Z"
+  },
+  {
+   "rid": "gto",
+   "vertical": "returnee",
+   "by": "rep",
+   "at": "2026-11-30T17:53:01.000Z"
   }
  ]
 }
