@@ -1,6 +1,6 @@
 {
- "version": "2026-11-30T17:30:45+00:00",
- "updated": "2026-11-30T17:30:45+00:00",
+ "version": "2026-11-30T17:36:12+00:00",
+ "updated": "2026-11-30T17:36:12+00:00",
  "participants": [
   {
    "id": "alondra-escudero",
@@ -969,6 +969,27 @@
    "source": "Ambassador",
    "at": "2026-11-30T17:29:03.000Z",
    "giros": 1
+  },
+  {
+   "pid": "axel-ortiz",
+   "vertical": "returnee",
+   "source": "ExPax General",
+   "at": "2026-11-30T17:35:00.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "ariadna-rios",
+   "vertical": "returnee",
+   "source": "ExPax General",
+   "at": "2026-11-30T17:35:01.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "diego-carpio",
+   "vertical": "referral",
+   "source": "Referral general",
+   "at": "2026-11-30T17:35:02.000Z",
+   "giros": 2
   }
  ],
  "spins": [
