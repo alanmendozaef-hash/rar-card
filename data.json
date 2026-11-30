@@ -1,6 +1,6 @@
 {
- "version": "2026-11-30T22:04:22+00:00",
- "updated": "2026-11-30T22:04:22+00:00",
+ "version": "2026-11-30T22:07:20+00:00",
+ "updated": "2026-11-30T22:07:20+00:00",
  "participants": [
   {
    "id": "alondra-escudero",
@@ -1734,6 +1734,62 @@
    "type": "sin",
    "delivered": true,
    "at": "2026-11-30T22:04:03.000Z"
+  },
+  {
+   "pid": "carol-barrera",
+   "prize": "Expense café $100",
+   "type": "costo",
+   "delivered": false,
+   "at": "2026-11-30T22:07:00.000Z"
+  },
+  {
+   "pid": "carol-barrera",
+   "prize": "A la bio a la bao",
+   "type": "gratis",
+   "delivered": true,
+   "at": "2026-11-30T22:07:01.000Z"
+  },
+  {
+   "pid": "ariadna-rios",
+   "prize": "Expense café $100",
+   "type": "costo",
+   "delivered": false,
+   "at": "2026-11-30T22:07:02.000Z"
+  },
+  {
+   "pid": "ariadna-rios",
+   "prize": "A la bio a la bao",
+   "type": "gratis",
+   "delivered": true,
+   "at": "2026-11-30T22:07:03.000Z"
+  },
+  {
+   "pid": "diego-carpio",
+   "prize": "Expense desayuno $100",
+   "type": "costo",
+   "delivered": false,
+   "at": "2026-11-30T22:07:04.000Z"
+  },
+  {
+   "pid": "diego-carpio",
+   "prize": "Vuelve a girar",
+   "type": "sin",
+   "delivered": true,
+   "at": "2026-11-30T22:07:05.000Z"
+  },
+  {
+   "pid": "diego-carpio",
+   "prize": "Abrazo de tu bestie laboral",
+   "type": "gratis",
+   "delivered": true,
+   "at": "2026-11-30T22:07:06.000Z"
+  },
+  {
+   "pid": "arturo-hernandez",
+   "prize": "Dulce RAR",
+   "type": "gratis",
+   "delivered": true,
+   "at": "2026-11-30T22:07:07.000Z"
   }
  ]
 }
