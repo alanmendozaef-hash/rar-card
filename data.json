@@ -1,15 +1,7 @@
 {
- "version": "2026-11-27T18:09:47+00:00",
- "updated": "2026-11-27T18:09:47+00:00",
+ "version": "2026-11-30T17:30:45+00:00",
+ "updated": "2026-11-30T17:30:45+00:00",
  "participants": [
-  {
-   "id": "alexa-lem",
-   "name": "Alexa Lem",
-   "office": "Oficinas",
-   "group": "Chihuahua",
-   "app": false,
-   "delivered": {}
-  },
   {
    "id": "alondra-escudero",
    "name": "Alondra Escudero",
@@ -79,6 +71,14 @@
    "name": "Catherine Viñas",
    "office": "Polanco",
    "group": "APP",
+   "app": false,
+   "delivered": {}
+  },
+  {
+   "id": "claudia-uranga",
+   "name": "Claudia Uranga",
+   "office": "Oficinas",
+   "group": "Chihuahua",
    "app": false,
    "delivered": {}
   },
@@ -940,6 +940,34 @@
    "vertical": "referral",
    "source": "Referral general",
    "at": "2026-11-27T16:18:00.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "ariadna-rios",
+   "vertical": "referral",
+   "source": "Referral general",
+   "at": "2026-11-30T17:29:00.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "claudia-uranga",
+   "vertical": "referral",
+   "source": "Referral general",
+   "at": "2026-11-30T17:29:01.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "luis-mendieta",
+   "vertical": "ambassador",
+   "source": "Ambassador",
+   "at": "2026-11-30T17:29:02.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "arturo-hernandez",
+   "vertical": "ambassador",
+   "source": "Ambassador",
+   "at": "2026-11-30T17:29:03.000Z",
    "giros": 1
   }
  ],
