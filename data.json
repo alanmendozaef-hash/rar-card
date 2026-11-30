@@ -1,6 +1,6 @@
 {
- "version": "2026-11-30T21:31:43+00:00",
- "updated": "2026-11-30T21:31:43+00:00",
+ "version": "2026-11-30T22:04:22+00:00",
+ "updated": "2026-11-30T22:04:22+00:00",
  "participants": [
   {
    "id": "alondra-escudero",
@@ -1706,6 +1706,34 @@
    "type": "costo",
    "delivered": false,
    "at": "2026-11-27T18:08:02.000Z"
+  },
+  {
+   "pid": "axel-ortiz",
+   "prize": "Suerte para la próxima",
+   "type": "sin",
+   "delivered": true,
+   "at": "2026-11-30T22:04:00.000Z"
+  },
+  {
+   "pid": "axel-ortiz",
+   "prize": "Abrazo de tu bestie laboral",
+   "type": "gratis",
+   "delivered": true,
+   "at": "2026-11-30T22:04:01.000Z"
+  },
+  {
+   "pid": "juana-garza",
+   "prize": "Gadget vintage EF",
+   "type": "gratis",
+   "delivered": false,
+   "at": "2026-11-30T22:04:02.000Z"
+  },
+  {
+   "pid": "juana-garza",
+   "prize": "Suerte para la próxima",
+   "type": "sin",
+   "delivered": true,
+   "at": "2026-11-30T22:04:03.000Z"
   }
  ]
 }
