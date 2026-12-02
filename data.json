@@ -1,6 +1,6 @@
 {
- "version": "2026-12-02T21:01:16+00:00",
- "updated": "2026-12-02T21:01:16+00:00",
+ "version": "2026-12-02T21:53:42+00:00",
+ "updated": "2026-12-02T21:53:42+00:00",
  "participants": [
   {
    "id": "alondra-escudero",
@@ -1038,6 +1038,13 @@
    "vertical": "referral",
    "source": "Referral general",
    "at": "2026-12-02T21:00:02.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "osiel-leon",
+   "vertical": "referral",
+   "source": "Referral general",
+   "at": "2026-12-02T21:53:00.000Z",
    "giros": 1
   }
  ],
