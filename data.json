@@ -1,6 +1,6 @@
 {
- "version": "2026-12-02T21:53:42+00:00",
- "updated": "2026-12-02T21:53:42+00:00",
+ "version": "2026-12-02T22:18:22+00:00",
+ "updated": "2026-12-02T22:18:22+00:00",
  "participants": [
   {
    "id": "alondra-escudero",
@@ -1839,6 +1839,160 @@
    "type": "gratis",
    "delivered": true,
    "at": "2026-11-30T22:07:07.000Z"
+  },
+  {
+   "pid": "samantha-david",
+   "prize": "Expense café $100",
+   "type": "costo",
+   "delivered": false,
+   "at": "2026-12-02T22:17:00.000Z"
+  },
+  {
+   "pid": "claudia-uranga",
+   "prize": "Expense desayuno o comida $100",
+   "type": "costo",
+   "delivered": false,
+   "at": "2026-12-02T22:17:01.000Z"
+  },
+  {
+   "pid": "barbara-garcia",
+   "prize": "Suerte para la próxima",
+   "type": "sin",
+   "delivered": true,
+   "at": "2026-12-02T22:17:02.000Z"
+  },
+  {
+   "pid": "barbara-garcia",
+   "prize": "Vuelve a girar",
+   "type": "sin",
+   "delivered": true,
+   "at": "2026-12-02T22:17:03.000Z"
+  },
+  {
+   "pid": "barbara-garcia",
+   "prize": "A la bio a la bao",
+   "type": "gratis",
+   "delivered": true,
+   "at": "2026-12-02T22:17:04.000Z"
+  },
+  {
+   "pid": "luciana-araujo",
+   "prize": "Amazon $100 (acumulable)",
+   "type": "costo",
+   "delivered": false,
+   "at": "2026-12-02T22:17:05.000Z"
+  },
+  {
+   "pid": "luciana-araujo",
+   "prize": "Amazon $100 (acumulable)",
+   "type": "costo",
+   "delivered": false,
+   "at": "2026-12-02T22:17:06.000Z"
+  },
+  {
+   "pid": "osiel-leon",
+   "prize": "A la bio a la bao",
+   "type": "gratis",
+   "delivered": true,
+   "at": "2026-12-02T22:17:07.000Z"
+  },
+  {
+   "pid": "osiel-leon",
+   "prize": "Suerte para la próxima",
+   "type": "sin",
+   "delivered": true,
+   "at": "2026-12-02T22:17:08.000Z"
+  },
+  {
+   "pid": "osiel-leon",
+   "prize": "Home Office",
+   "type": "costo",
+   "delivered": false,
+   "at": "2026-12-02T22:17:09.000Z"
+  },
+  {
+   "pid": "osiel-leon",
+   "prize": "Abrazo de tu bestie laboral",
+   "type": "gratis",
+   "delivered": true,
+   "at": "2026-12-02T22:17:10.000Z"
+  },
+  {
+   "pid": "luis-mendieta",
+   "prize": "Expense desayuno $100",
+   "type": "costo",
+   "delivered": false,
+   "at": "2026-12-02T22:17:11.000Z"
+  },
+  {
+   "pid": "luis-mendieta",
+   "prize": "Amazon $100 (acumulable)",
+   "type": "costo",
+   "delivered": false,
+   "at": "2026-12-02T22:17:12.000Z"
+  },
+  {
+   "pid": "luis-mendieta",
+   "prize": "Abrazo de tu bestie laboral",
+   "type": "gratis",
+   "delivered": true,
+   "at": "2026-12-02T22:17:13.000Z"
+  },
+  {
+   "pid": "luis-mendieta",
+   "prize": "Abrazo de tu bestie laboral",
+   "type": "gratis",
+   "delivered": true,
+   "at": "2026-12-02T22:17:14.000Z"
+  },
+  {
+   "pid": "luis-mendieta",
+   "prize": "Gadget vintage EF",
+   "type": "gratis",
+   "delivered": false,
+   "at": "2026-12-02T22:17:15.000Z"
+  },
+  {
+   "pid": "luis-mendieta",
+   "prize": "Amazon $100 (acumulable)",
+   "type": "costo",
+   "delivered": false,
+   "at": "2026-12-02T22:17:16.000Z"
+  },
+  {
+   "pid": "luis-mendieta",
+   "prize": "Abrazo de tu bestie laboral",
+   "type": "gratis",
+   "delivered": true,
+   "at": "2026-12-02T22:17:17.000Z"
+  },
+  {
+   "pid": "luis-mendieta",
+   "prize": "Vuelve a girar",
+   "type": "sin",
+   "delivered": true,
+   "at": "2026-12-02T22:17:18.000Z"
+  },
+  {
+   "pid": "luis-mendieta",
+   "prize": "Abrazo de tu bestie laboral",
+   "type": "gratis",
+   "delivered": true,
+   "at": "2026-12-02T22:17:19.000Z"
+  },
+  {
+   "pid": "luis-mendieta",
+   "prize": "Abrazo de tu bestie laboral",
+   "type": "gratis",
+   "delivered": true,
+   "at": "2026-12-02T22:17:20.000Z"
+  },
+  {
+   "pid": "luis-mendieta",
+   "prize": "Home Office",
+   "type": "costo",
+   "delivered": false,
+   "at": "2026-12-02T22:17:21.000Z"
   }
  ]
 }
