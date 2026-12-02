@@ -1,6 +1,6 @@
 {
- "version": "2026-12-01T17:43:53+00:00",
- "updated": "2026-12-01T17:43:53+00:00",
+ "version": "2026-12-02T21:01:16+00:00",
+ "updated": "2026-12-02T21:01:16+00:00",
  "participants": [
   {
    "id": "alondra-escudero",
@@ -1017,6 +1017,27 @@
    "vertical": "referral",
    "source": "Referral general",
    "at": "2026-12-01T17:43:00.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "lilia-argote",
+   "vertical": "referral",
+   "source": "Referral general",
+   "at": "2026-12-02T21:00:00.000Z",
+   "giros": 2
+  },
+  {
+   "pid": "barbara-garcia",
+   "vertical": "returnee",
+   "source": "ExPax General",
+   "at": "2026-12-02T21:00:01.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "mirna-perez",
+   "vertical": "referral",
+   "source": "Referral general",
+   "at": "2026-12-02T21:00:02.000Z",
    "giros": 1
   }
  ],
