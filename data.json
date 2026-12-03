@@ -1,6 +1,6 @@
 {
- "version": "2026-12-03T23:28:33+00:00",
- "updated": "2026-12-03T23:28:33+00:00",
+ "version": "2026-12-03T23:42:46+00:00",
+ "updated": "2026-12-03T23:42:46+00:00",
  "participants": [
   {
    "id": "alondra-escudero",
@@ -1111,6 +1111,13 @@
    "vertical": "referral",
    "source": "Referral general",
    "at": "2026-12-03T23:26:05.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "brenda-duran",
+   "vertical": "ambassador",
+   "source": "Ambassador",
+   "at": "2026-12-03T23:42:00.000Z",
    "giros": 1
   }
  ],
