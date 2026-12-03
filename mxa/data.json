@@ -1,6 +1,6 @@
 {
- "version": "2026-12-01T22:26:18+00:00",
- "updated": "2026-12-01T22:26:18+00:00",
+ "version": "2026-12-03T23:28:35+00:00",
+ "updated": "2026-12-03T23:28:35+00:00",
  "regions": [
   {
    "id": "acapulco",
@@ -654,6 +654,90 @@
    "vertical": "ambassador",
    "by": "rep",
    "at": "2026-12-01T22:25:00.000Z"
+  },
+  {
+   "rid": "saltillo",
+   "vertical": "ambassador",
+   "by": "rep",
+   "at": "2026-12-03T23:27:00.000Z"
+  },
+  {
+   "rid": "la-paz",
+   "vertical": "returnee",
+   "by": "rep",
+   "at": "2026-12-03T23:27:01.000Z"
+  },
+  {
+   "rid": "la-paz",
+   "vertical": "returnee",
+   "by": "rep",
+   "at": "2026-12-03T23:27:02.000Z"
+  },
+  {
+   "rid": "la-paz",
+   "vertical": "ambassador",
+   "by": "rep",
+   "at": "2026-12-03T23:27:03.000Z"
+  },
+  {
+   "rid": "culiacan",
+   "vertical": "ambassador",
+   "by": "rep",
+   "at": "2026-12-03T23:27:04.000Z"
+  },
+  {
+   "rid": "san-luis",
+   "vertical": "ambassador",
+   "by": "rep",
+   "at": "2026-12-03T23:27:05.000Z"
+  },
+  {
+   "rid": "morelia",
+   "vertical": "ambassador",
+   "by": "rep",
+   "at": "2026-12-03T23:27:06.000Z"
+  },
+  {
+   "rid": "morelia",
+   "vertical": "ambassador",
+   "by": "rep",
+   "at": "2026-12-03T23:27:07.000Z"
+  },
+  {
+   "rid": "morelia",
+   "vertical": "ambassador",
+   "by": "rep",
+   "at": "2026-12-03T23:27:08.000Z"
+  },
+  {
+   "rid": "morelia",
+   "vertical": "ambassador",
+   "by": "rep",
+   "at": "2026-12-03T23:27:09.000Z"
+  },
+  {
+   "rid": "morelia",
+   "vertical": "ambassador",
+   "by": "rep",
+   "at": "2026-12-03T23:27:10.000Z"
+  },
+  {
+   "rid": "morelia",
+   "vertical": "returnee",
+   "by": "rep",
+   "at": "2026-12-03T23:27:11.000Z"
+  },
+  {
+   "rid": "tapachula",
+   "vertical": "returnee",
+   "by": "rep",
+   "at": "2026-12-03T23:27:12.000Z"
+  },
+  {
+   "rid": "veracruz",
+   "vertical": "referral",
+   "by": "sales",
+   "at": "2026-12-03T23:27:13.000Z"
   }
  ]
 }
