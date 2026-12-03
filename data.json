@@ -1,6 +1,6 @@
 {
- "version": "2026-12-03T16:23:15+00:00",
- "updated": "2026-12-03T16:23:15+00:00",
+ "version": "2026-12-03T23:28:33+00:00",
+ "updated": "2026-12-03T23:28:33+00:00",
  "participants": [
   {
    "id": "alondra-escudero",
@@ -464,13 +464,15 @@
    "pid": "lilia-argote",
    "vertical": "referral",
    "source": "Referral general",
-   "at": "2026-11-06T21:31:01.000Z"
+   "at": "2026-11-06T21:31:01.000Z",
+   "giros": 1
   },
   {
    "pid": "lilia-argote",
    "vertical": "referral",
    "source": "Referral general",
-   "at": "2026-11-06T21:31:02.000Z"
+   "at": "2026-11-06T21:31:02.000Z",
+   "giros": 1
   },
   {
    "pid": "arturo-hernandez",
@@ -578,7 +580,8 @@
    "pid": "edu-juarez",
    "vertical": "ambassador",
    "source": "Ambassador",
-   "at": "2026-11-13T15:58:30.000Z"
+   "at": "2026-11-13T15:58:30.000Z",
+   "giros": 2
   },
   {
    "pid": "juana-garza",
@@ -1066,6 +1069,48 @@
    "vertical": "referral",
    "source": "Referral general",
    "at": "2026-12-03T16:23:00.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "ariadna-rios",
+   "vertical": "referral",
+   "source": "Referral general",
+   "at": "2026-12-03T23:26:00.000Z",
+   "giros": 2
+  },
+  {
+   "pid": "luis-mendieta",
+   "vertical": "returnee",
+   "source": "ExPax General",
+   "at": "2026-12-03T23:26:01.000Z",
+   "giros": 2
+  },
+  {
+   "pid": "jorge-jimenez",
+   "vertical": "returnee",
+   "source": "ExPax General",
+   "at": "2026-12-03T23:26:02.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "lilia-argote",
+   "vertical": "referral",
+   "source": "Referral general",
+   "at": "2026-12-03T23:26:03.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "marianne-rodriguez",
+   "vertical": "referral",
+   "source": "Referral general",
+   "at": "2026-12-03T23:26:04.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "osiel-leon",
+   "vertical": "referral",
+   "source": "Referral general",
+   "at": "2026-12-03T23:26:05.000Z",
    "giros": 1
   }
  ],
