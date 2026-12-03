@@ -1,6 +1,6 @@
 {
- "version": "2026-12-03T23:42:46+00:00",
- "updated": "2026-12-03T23:42:46+00:00",
+ "version": "2026-12-03T23:47:44+00:00",
+ "updated": "2026-12-03T23:47:44+00:00",
  "participants": [
   {
    "id": "alondra-escudero",
@@ -532,7 +532,8 @@
    "pid": "carol-barrera",
    "vertical": "referral",
    "source": "Referral general",
-   "at": "2026-11-09T18:56:02.000Z"
+   "at": "2026-11-09T18:56:02.000Z",
+   "giros": 2
   },
   {
    "pid": "juana-garza",
@@ -1118,6 +1119,76 @@
    "vertical": "ambassador",
    "source": "Ambassador",
    "at": "2026-12-03T23:42:00.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "axel-ortiz",
+   "vertical": "returnee",
+   "source": "ExPax General",
+   "at": "2026-12-03T23:46:00.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "axel-ortiz",
+   "vertical": "referral",
+   "source": "Referral general",
+   "at": "2026-12-03T23:46:01.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "axel-ortiz",
+   "vertical": "referral",
+   "source": "Referral general",
+   "at": "2026-12-03T23:46:02.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "axel-ortiz",
+   "vertical": "referral",
+   "source": "Referral general",
+   "at": "2026-12-03T23:46:03.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "edu-juarez",
+   "vertical": "ambassador",
+   "source": "Ambassador",
+   "at": "2026-12-03T23:46:04.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "marianne-rodriguez",
+   "vertical": "referral",
+   "source": "Referral general",
+   "at": "2026-12-03T23:46:05.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "mirna-perez",
+   "vertical": "returnee",
+   "source": "ExPax General",
+   "at": "2026-12-03T23:46:06.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "natalie-newby",
+   "vertical": "returnee",
+   "source": "ExPax General",
+   "at": "2026-12-03T23:46:07.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "arturo-hernandez",
+   "vertical": "referral",
+   "source": "Referral general",
+   "at": "2026-12-03T23:46:08.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "jeanette-ocampo",
+   "vertical": "referral",
+   "source": "Referral general",
+   "at": "2026-12-03T23:46:09.000Z",
    "giros": 1
   }
  ],
