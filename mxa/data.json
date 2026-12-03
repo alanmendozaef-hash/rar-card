@@ -1,6 +1,6 @@
 {
- "version": "2026-12-03T23:28:35+00:00",
- "updated": "2026-12-03T23:28:35+00:00",
+ "version": "2026-12-03T23:47:46+00:00",
+ "updated": "2026-12-03T23:47:46+00:00",
  "regions": [
   {
    "id": "acapulco",
@@ -738,6 +738,54 @@
    "vertical": "referral",
    "by": "sales",
    "at": "2026-12-03T23:27:13.000Z"
+  },
+  {
+   "rid": "torreon",
+   "vertical": "ambassador",
+   "by": "sales",
+   "at": "2026-12-03T23:47:00.000Z"
+  },
+  {
+   "rid": "gto",
+   "vertical": "returnee",
+   "by": "rep",
+   "at": "2026-12-03T23:47:01.000Z"
+  },
+  {
+   "rid": "morelia",
+   "vertical": "returnee",
+   "by": "rep",
+   "at": "2026-12-03T23:47:02.000Z"
+  },
+  {
+   "rid": "gto",
+   "vertical": "returnee",
+   "by": "sales",
+   "at": "2026-12-03T23:47:03.000Z"
+  },
+  {
+   "rid": "hidalgo",
+   "vertical": "referral",
+   "by": "rep",
+   "at": "2026-12-03T23:47:04.000Z"
+  },
+  {
+   "rid": "la-paz",
+   "vertical": "ambassador",
+   "by": "rep",
+   "at": "2026-12-03T23:47:05.000Z"
+  },
+  {
+   "rid": "la-paz",
+   "vertical": "referral",
+   "by": "rep",
+   "at": "2026-12-03T23:47:06.000Z"
+  },
+  {
+   "rid": "morelia",
+   "vertical": "ambassador",
+   "by": "rep",
+   "at": "2026-12-03T23:47:07.000Z"
   }
  ]
 }
