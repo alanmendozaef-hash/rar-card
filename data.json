@@ -1,6 +1,6 @@
 {
- "version": "2026-12-03T23:47:44+00:00",
- "updated": "2026-12-03T23:47:44+00:00",
+ "version": "2026-12-04T21:28:12+00:00",
+ "updated": "2026-12-04T21:28:12+00:00",
  "participants": [
   {
    "id": "alondra-escudero",
@@ -1189,6 +1189,20 @@
    "vertical": "referral",
    "source": "Referral general",
    "at": "2026-12-03T23:46:09.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "arturo-hernandez",
+   "vertical": "ambassador",
+   "source": "Ambassador",
+   "at": "2026-12-04T21:27:00.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "arturo-hernandez",
+   "vertical": "ambassador",
+   "source": "Ambassador",
+   "at": "2026-12-04T21:27:01.000Z",
    "giros": 1
   }
  ],
