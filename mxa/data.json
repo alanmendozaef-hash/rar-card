@@ -1,6 +1,6 @@
 {
- "version": "2026-12-03T23:47:46+00:00",
- "updated": "2026-12-03T23:47:46+00:00",
+ "version": "2026-12-04T00:22:10+00:00",
+ "updated": "2026-12-04T00:22:10+00:00",
  "regions": [
   {
    "id": "acapulco",
@@ -786,6 +786,18 @@
    "vertical": "ambassador",
    "by": "rep",
    "at": "2026-12-03T23:47:07.000Z"
+  },
+  {
+   "rid": "gto",
+   "vertical": "referral",
+   "by": "rep",
+   "at": "2026-12-04T00:21:00.000Z"
+  },
+  {
+   "rid": "gto",
+   "vertical": "returnee",
+   "by": "rep",
+   "at": "2026-12-04T00:21:01.000Z"
   }
  ]
 }
