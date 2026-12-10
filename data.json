@@ -1,6 +1,6 @@
 {
- "version": "2026-12-10T22:07:48+00:00",
- "updated": "2026-12-10T22:07:48+00:00",
+ "version": "2026-12-10T22:10:07+00:00",
+ "updated": "2026-12-10T22:10:07+00:00",
  "participants": [
   {
    "id": "alondra-escudero",
@@ -1217,6 +1217,20 @@
    "vertical": "referral",
    "source": "Referral general",
    "at": "2026-12-10T22:07:00.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "sebastian-zarate",
+   "vertical": "ambassador",
+   "source": "Ambassador",
+   "at": "2026-12-10T22:09:00.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "sebastian-zarate",
+   "vertical": "returnee",
+   "source": "ExPax General",
+   "at": "2026-12-10T22:09:01.000Z",
    "giros": 1
   }
  ],
