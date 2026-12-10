@@ -1,6 +1,6 @@
 {
- "version": "2026-12-08T17:17:36+00:00",
- "updated": "2026-12-08T17:17:36+00:00",
+ "version": "2026-12-10T22:07:48+00:00",
+ "updated": "2026-12-10T22:07:48+00:00",
  "participants": [
   {
    "id": "alondra-escudero",
@@ -1210,6 +1210,13 @@
    "vertical": "ambassador",
    "source": "Ambassador",
    "at": "2026-12-07T22:00:00.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "carol-barrera",
+   "vertical": "referral",
+   "source": "Referral general",
+   "at": "2026-12-10T22:07:00.000Z",
    "giros": 1
   }
  ],
