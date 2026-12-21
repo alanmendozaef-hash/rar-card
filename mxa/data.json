@@ -1,6 +1,6 @@
 {
- "version": "2026-12-10T22:10:09+00:00",
- "updated": "2026-12-10T22:10:09+00:00",
+ "version": "2026-12-21T17:43:15+00:00",
+ "updated": "2026-12-21T17:43:15+00:00",
  "regions": [
   {
    "id": "acapulco",
@@ -816,6 +816,24 @@
    "vertical": "returnee",
    "by": "sales",
    "at": "2026-12-10T22:07:02.000Z"
+  },
+  {
+   "rid": "toluca",
+   "vertical": "referral",
+   "by": "rep",
+   "at": "2026-12-21T17:43:00.000Z"
+  },
+  {
+   "rid": "merida",
+   "vertical": "returnee",
+   "by": "rep",
+   "at": "2026-12-21T17:43:01.000Z"
+  },
+  {
+   "rid": "cancun",
+   "vertical": "referral",
+   "by": "rep",
+   "at": "2026-12-21T17:43:02.000Z"
   }
  ]
 }
