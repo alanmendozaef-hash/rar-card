@@ -1,6 +1,6 @@
 {
- "version": "2026-12-21T17:43:13+00:00",
- "updated": "2026-12-21T17:43:13+00:00",
+ "version": "2026-12-21T17:44:08+00:00",
+ "updated": "2026-12-21T17:44:08+00:00",
  "participants": [
   {
    "id": "alondra-escudero",
@@ -1281,6 +1281,13 @@
    "source": "Referral",
    "at": "2026-12-21T17:42:06.000Z",
    "giros": 1
+  },
+  {
+   "pid": "luis-mendieta",
+   "vertical": "ambassador",
+   "source": "Ambassador",
+   "at": "2026-12-21T17:44:00.000Z",
+   "giros": 2
   }
  ],
  "spins": [
