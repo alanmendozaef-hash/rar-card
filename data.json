@@ -1,6 +1,6 @@
 {
- "version": "2026-12-22T20:04:43+00:00",
- "updated": "2026-12-22T20:04:43+00:00",
+ "version": "2026-12-22T21:22:19+00:00",
+ "updated": "2026-12-22T21:22:19+00:00",
  "participants": [
   {
    "id": "alondra-escudero",
@@ -1316,6 +1316,13 @@
    "source": "ExPax General",
    "at": "2026-12-22T20:05:00.000Z",
    "giros": 2
+  },
+  {
+   "pid": "ariadna-rios",
+   "vertical": "referral",
+   "source": "Referral general",
+   "at": "2026-12-22T21:21:00.000Z",
+   "giros": 1
   }
  ],
  "spins": [
