@@ -1,6 +1,6 @@
 {
- "version": "2026-12-22T21:22:19+00:00",
- "updated": "2026-12-22T21:22:19+00:00",
+ "version": "2026-12-23T18:06:45+00:00",
+ "updated": "2026-12-23T18:06:45+00:00",
  "participants": [
   {
    "id": "alondra-escudero",
@@ -1322,6 +1322,13 @@
    "vertical": "referral",
    "source": "Referral general",
    "at": "2026-12-22T21:21:00.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "sebastian-zarate",
+   "vertical": "ambassador",
+   "source": "Ambassador",
+   "at": "2026-12-23T18:06:00.000Z",
    "giros": 1
   }
  ],
