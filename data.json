@@ -1,6 +1,6 @@
 {
- "version": "2026-12-23T18:06:45+00:00",
- "updated": "2026-12-23T18:06:45+00:00",
+ "version": "2026-12-24T17:03:56+00:00",
+ "updated": "2026-12-24T17:03:56+00:00",
  "participants": [
   {
    "id": "alondra-escudero",
@@ -1329,6 +1329,13 @@
    "vertical": "ambassador",
    "source": "Ambassador",
    "at": "2026-12-23T18:06:00.000Z",
+   "giros": 1
+  },
+  {
+   "pid": "marianne-rodriguez",
+   "vertical": "ambassador",
+   "source": "Ambassador",
+   "at": "2026-12-24T17:03:00.000Z",
    "giros": 1
   }
  ],
